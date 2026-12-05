@@ -51,7 +51,7 @@ def ad(id_, avito_id, address, v):
     <ServiceType>Деловые услуги</ServiceType>
     <ServiceSubtype>Юридические услуги</ServiceSubtype>
     <ServiceSubspecies>Финансовые обязательства</ServiceSubspecies>
-    {multi("FinanceSpecialization", ["Банкротство, списание задолженности", "Защита по кредитным спорам", "Реструктуризация долгов"])}
+    <FinanceSpecialization>Банкротство, списание задолженности</FinanceSpecialization>
     <LegalStatus>Юридическая компания</LegalStatus>
     <WorkExperience>10 лет и больше</WorkExperience>
     {multi("FormatWork", ["Сопровождение до результата", "Долгосрочное сотрудничество или абонентское сопровождение"])}
@@ -80,5 +80,5 @@ if __name__ == "__main__":
     only = sys.argv[1:]  # пусто = все
     body = "".join(ad(*a) for a in ADS if not only or a[0] in only)
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<Ads formatVersion="3" target="Avito.ru">\n' + body + "</Ads>\n"
-    open("feed/avito_ready.xml", "w").write(xml)
+    open("feed/avito.xml", "w").write(xml)
     print(len(xml), "bytes,", body.count("<Ad>"), "ads")
