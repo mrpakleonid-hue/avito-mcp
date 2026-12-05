@@ -1,3 +1,347 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Ads formatVersion="3" target="Avito.ru">
+  <Ad>
+    <Id>UK-ESS-1</Id>
+    <AvitoId>3574620156</AvitoId>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>Юридические услуги</ServiceSubtype>
+    <ServiceSubspecies>Финансовые обязательства</ServiceSubspecies>
+    <FinanceSpecialization><Option>Банкротство, списание задолженности</Option><Option>Защита по кредитным спорам</Option><Option>Реструктуризация долгов</Option></FinanceSpecialization>
+    <LegalStatus>Юридическая компания</LegalStatus>
+    <WorkExperience>10 лет и больше</WorkExperience>
+    <FormatWork><Option>Сопровождение до результата</Option><Option>Долгосрочное сотрудничество или абонентское сопровождение</Option></FormatWork>
+    <TypesOfCourts><Option>Суды общей юрисдикции</Option><Option>Арбитражные суды</Option></TypesOfCourts>
+    <WorkWith><Option>Физические лица</Option><Option>Самозанятые</Option></WorkWith>
+    <MethodOfBankruptcy><Option>Судебное</Option><Option>Внесудебное</Option></MethodOfBankruptcy>
+    <HelpIsProvided><Option>Заёмщик</Option></HelpIsProvided>
+    <TypesOfLoans><Option>Потребительский кредит</Option><Option>Кредитная карта</Option><Option>Микрозайм</Option><Option>Ипотека</Option><Option>Автокредит</Option></TypesOfLoans>
+    <TypesOfDebt><Option>Кредит</Option><Option>Кредитная карта</Option><Option>Микрозайм</Option><Option>Ипотека</Option><Option>Задолженность по налогам</Option><Option>Задолженность по распискам</Option><Option>Задолженность по штрафам</Option><Option>Задолженность по договорам</Option><Option>Задолженность по ЖКХ</Option></TypesOfDebt>
+    <DifficultSituations><Option>Долг передан коллекторам</Option><Option>Много кредиторов</Option><Option>Есть судебное решение</Option><Option>Идёт исполнительное производство, есть аресты</Option><Option>Есть поручитель или созаёмщик</Option></DifficultSituations>
+    <TakeUrgentOrders>Да</TakeUrgentOrders>
+    <Place><Option>Удалённо</Option><Option>У себя</Option></Place>
+    <Prepayment>Нет</Prepayment>
+    <Consultations>Есть</Consultations>
+    <WorkWithContract>Да</WorkWithContract>
+    <Price>4000</Price>
+    <Title>Уменьшим платежи по долгам в 5 раз</Title>
+    <Description><![CDATA[<p><strong>Сколько вы платите всем банкам и МФО каждый месяц — и уже не справляетесь?</strong> Напишите нам эту сумму. Уменьшим ваш платёж в 5 раз, а долги спишем через банкротство. Через год вы будете жить без долгов.</p>
+<p>Было 25 000 ₽ в месяц банкам → стало 5 000 ₽ нам.<br>Было 50 000 ₽ → стало 10 000 ₽.</p>
+<p>👉 Напишите в чат сумму ваших платежей — посчитаем ваш новый платёж за 5 минут.</p>
+<ul>
+<li>Спишем кредиты, микрозаймы, кредитные карты, налоги и долги ЖКХ — по закону, через суд</li>
+<li>Остановим звонки коллекторов, аресты и удержания с зарплаты</li>
+<li>Сохраним единственное жильё</li>
+<li>Оплата частями от 4 000 ₽ в месяц — без процентов и банков</li>
+<li>Работаем с 2014 года</li>
+<li>Официальный договор, личный юрист, полная конфиденциальность</li>
+</ul>
+<p>Консультация бесплатно — по телефону, в офисе или онлайн.<br>📞 Звоните или напишите в чат «ДОЛГ» — ответим за 5 минут.</p>
+<p><em>Абонентское обслуживание: 4 000 ₽/мес до 36 мес. или 10 000 ₽/мес до 12 мес. Обязательные расходы процедуры оплачиваются отдельно.</em></p>]]></Description>
+    <Address>Ставропольский край, Ессентуки, Пятигорская ул., 139</Address>
+    <Images><Image url="https://raw.githubusercontent.com/mrpakleonid-hue/avito-mcp/main/feed/img/avito-hook.png"/></Images>
+  </Ad>
+  <Ad>
+    <Id>UK-KIS-1</Id>
+    <AvitoId>3958342704</AvitoId>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>Юридические услуги</ServiceSubtype>
+    <ServiceSubspecies>Финансовые обязательства</ServiceSubspecies>
+    <FinanceSpecialization><Option>Банкротство, списание задолженности</Option><Option>Защита по кредитным спорам</Option><Option>Реструктуризация долгов</Option></FinanceSpecialization>
+    <LegalStatus>Юридическая компания</LegalStatus>
+    <WorkExperience>10 лет и больше</WorkExperience>
+    <FormatWork><Option>Сопровождение до результата</Option><Option>Долгосрочное сотрудничество или абонентское сопровождение</Option></FormatWork>
+    <TypesOfCourts><Option>Суды общей юрисдикции</Option><Option>Арбитражные суды</Option></TypesOfCourts>
+    <WorkWith><Option>Физические лица</Option><Option>Самозанятые</Option></WorkWith>
+    <MethodOfBankruptcy><Option>Судебное</Option><Option>Внесудебное</Option></MethodOfBankruptcy>
+    <HelpIsProvided><Option>Заёмщик</Option></HelpIsProvided>
+    <TypesOfLoans><Option>Потребительский кредит</Option><Option>Кредитная карта</Option><Option>Микрозайм</Option><Option>Ипотека</Option><Option>Автокредит</Option></TypesOfLoans>
+    <TypesOfDebt><Option>Кредит</Option><Option>Кредитная карта</Option><Option>Микрозайм</Option><Option>Ипотека</Option><Option>Задолженность по налогам</Option><Option>Задолженность по распискам</Option><Option>Задолженность по штрафам</Option><Option>Задолженность по договорам</Option><Option>Задолженность по ЖКХ</Option></TypesOfDebt>
+    <DifficultSituations><Option>Долг передан коллекторам</Option><Option>Много кредиторов</Option><Option>Есть судебное решение</Option><Option>Идёт исполнительное производство, есть аресты</Option><Option>Есть поручитель или созаёмщик</Option></DifficultSituations>
+    <TakeUrgentOrders>Да</TakeUrgentOrders>
+    <Place><Option>Удалённо</Option><Option>У себя</Option></Place>
+    <Prepayment>Нет</Prepayment>
+    <Consultations>Есть</Consultations>
+    <WorkWithContract>Да</WorkWithContract>
+    <Price>4000</Price>
+    <Title>Уменьшим платежи по долгам в 5 раз</Title>
+    <Description><![CDATA[<p><strong>Сколько вы платите всем банкам и МФО каждый месяц — и уже не справляетесь?</strong> Напишите нам эту сумму. Уменьшим ваш платёж в 5 раз, а долги спишем через банкротство. Через год вы будете жить без долгов.</p>
+<p>Было 25 000 ₽ в месяц банкам → стало 5 000 ₽ нам.<br>Было 50 000 ₽ → стало 10 000 ₽.</p>
+<p>👉 Напишите в чат сумму ваших платежей — посчитаем ваш новый платёж за 5 минут.</p>
+<ul>
+<li>Спишем кредиты, микрозаймы, кредитные карты, налоги и долги ЖКХ — по закону, через суд</li>
+<li>Остановим звонки коллекторов, аресты и удержания с зарплаты</li>
+<li>Сохраним единственное жильё</li>
+<li>Оплата частями от 4 000 ₽ в месяц — без процентов и банков</li>
+<li>Работаем с 2014 года</li>
+<li>Официальный договор, личный юрист, полная конфиденциальность</li>
+</ul>
+<p>Консультация бесплатно — по телефону, в офисе или онлайн.<br>📞 Звоните или напишите в чат «ДОЛГ» — ответим за 5 минут.</p>
+<p><em>Абонентское обслуживание: 4 000 ₽/мес до 36 мес. или 10 000 ₽/мес до 12 мес. Обязательные расходы процедуры оплачиваются отдельно.</em></p>]]></Description>
+    <Address>Ставропольский край, Кисловодск, пр-т Победы, 94</Address>
+    <Images><Image url="https://raw.githubusercontent.com/mrpakleonid-hue/avito-mcp/main/feed/img/avito-hook.png"/></Images>
+  </Ad>
+  <Ad>
+    <Id>UK-ZHV-1</Id>
+    <AvitoId>3957662576</AvitoId>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>Юридические услуги</ServiceSubtype>
+    <ServiceSubspecies>Финансовые обязательства</ServiceSubspecies>
+    <FinanceSpecialization><Option>Банкротство, списание задолженности</Option><Option>Защита по кредитным спорам</Option><Option>Реструктуризация долгов</Option></FinanceSpecialization>
+    <LegalStatus>Юридическая компания</LegalStatus>
+    <WorkExperience>10 лет и больше</WorkExperience>
+    <FormatWork><Option>Сопровождение до результата</Option><Option>Долгосрочное сотрудничество или абонентское сопровождение</Option></FormatWork>
+    <TypesOfCourts><Option>Суды общей юрисдикции</Option><Option>Арбитражные суды</Option></TypesOfCourts>
+    <WorkWith><Option>Физические лица</Option><Option>Самозанятые</Option></WorkWith>
+    <MethodOfBankruptcy><Option>Судебное</Option><Option>Внесудебное</Option></MethodOfBankruptcy>
+    <HelpIsProvided><Option>Заёмщик</Option></HelpIsProvided>
+    <TypesOfLoans><Option>Потребительский кредит</Option><Option>Кредитная карта</Option><Option>Микрозайм</Option><Option>Ипотека</Option><Option>Автокредит</Option></TypesOfLoans>
+    <TypesOfDebt><Option>Кредит</Option><Option>Кредитная карта</Option><Option>Микрозайм</Option><Option>Ипотека</Option><Option>Задолженность по налогам</Option><Option>Задолженность по распискам</Option><Option>Задолженность по штрафам</Option><Option>Задолженность по договорам</Option><Option>Задолженность по ЖКХ</Option></TypesOfDebt>
+    <DifficultSituations><Option>Долг передан коллекторам</Option><Option>Много кредиторов</Option><Option>Есть судебное решение</Option><Option>Идёт исполнительное производство, есть аресты</Option><Option>Есть поручитель или созаёмщик</Option></DifficultSituations>
+    <TakeUrgentOrders>Да</TakeUrgentOrders>
+    <Place><Option>Удалённо</Option><Option>У себя</Option></Place>
+    <Prepayment>Нет</Prepayment>
+    <Consultations>Есть</Consultations>
+    <WorkWithContract>Да</WorkWithContract>
+    <Price>4000</Price>
+    <Title>Уменьшим платежи по долгам в 5 раз</Title>
+    <Description><![CDATA[<p><strong>Сколько вы платите всем банкам и МФО каждый месяц — и уже не справляетесь?</strong> Напишите нам эту сумму. Уменьшим ваш платёж в 5 раз, а долги спишем через банкротство. Через год вы будете жить без долгов.</p>
+<p>Было 25 000 ₽ в месяц банкам → стало 5 000 ₽ нам.<br>Было 50 000 ₽ → стало 10 000 ₽.</p>
+<p>👉 Напишите в чат сумму ваших платежей — посчитаем ваш новый платёж за 5 минут.</p>
+<ul>
+<li>Спишем кредиты, микрозаймы, кредитные карты, налоги и долги ЖКХ — по закону, через суд</li>
+<li>Остановим звонки коллекторов, аресты и удержания с зарплаты</li>
+<li>Сохраним единственное жильё</li>
+<li>Оплата частями от 4 000 ₽ в месяц — без процентов и банков</li>
+<li>Работаем с 2014 года</li>
+<li>Официальный договор, личный юрист, полная конфиденциальность</li>
+</ul>
+<p>Консультация бесплатно — по телефону, в офисе или онлайн.<br>📞 Звоните или напишите в чат «ДОЛГ» — ответим за 5 минут.</p>
+<p><em>Абонентское обслуживание: 4 000 ₽/мес до 36 мес. или 10 000 ₽/мес до 12 мес. Обязательные расходы процедуры оплачиваются отдельно.</em></p>]]></Description>
+    <Address>Ставропольский край, Железноводск, ул. Ленина</Address>
+    <Images><Image url="https://raw.githubusercontent.com/mrpakleonid-hue/avito-mcp/main/feed/img/avito-hook.png"/></Images>
+  </Ad>
+  <Ad>
+    <Id>UK-SPB-1</Id>
+    <AvitoId>7285682162</AvitoId>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>Юридические услуги</ServiceSubtype>
+    <ServiceSubspecies>Финансовые обязательства</ServiceSubspecies>
+    <FinanceSpecialization><Option>Банкротство, списание задолженности</Option><Option>Защита по кредитным спорам</Option><Option>Реструктуризация долгов</Option></FinanceSpecialization>
+    <LegalStatus>Юридическая компания</LegalStatus>
+    <WorkExperience>10 лет и больше</WorkExperience>
+    <FormatWork><Option>Сопровождение до результата</Option><Option>Долгосрочное сотрудничество или абонентское сопровождение</Option></FormatWork>
+    <TypesOfCourts><Option>Суды общей юрисдикции</Option><Option>Арбитражные суды</Option></TypesOfCourts>
+    <WorkWith><Option>Физические лица</Option><Option>Самозанятые</Option></WorkWith>
+    <MethodOfBankruptcy><Option>Судебное</Option><Option>Внесудебное</Option></MethodOfBankruptcy>
+    <HelpIsProvided><Option>Заёмщик</Option></HelpIsProvided>
+    <TypesOfLoans><Option>Потребительский кредит</Option><Option>Кредитная карта</Option><Option>Микрозайм</Option><Option>Ипотека</Option><Option>Автокредит</Option></TypesOfLoans>
+    <TypesOfDebt><Option>Кредит</Option><Option>Кредитная карта</Option><Option>Микрозайм</Option><Option>Ипотека</Option><Option>Задолженность по налогам</Option><Option>Задолженность по распискам</Option><Option>Задолженность по штрафам</Option><Option>Задолженность по договорам</Option><Option>Задолженность по ЖКХ</Option></TypesOfDebt>
+    <DifficultSituations><Option>Долг передан коллекторам</Option><Option>Много кредиторов</Option><Option>Есть судебное решение</Option><Option>Идёт исполнительное производство, есть аресты</Option><Option>Есть поручитель или созаёмщик</Option></DifficultSituations>
+    <TakeUrgentOrders>Да</TakeUrgentOrders>
+    <Place><Option>Удалённо</Option><Option>У себя</Option></Place>
+    <Prepayment>Нет</Prepayment>
+    <Consultations>Есть</Consultations>
+    <WorkWithContract>Да</WorkWithContract>
+    <Price>4000</Price>
+    <Title>Уменьшим платежи по долгам в 5 раз</Title>
+    <Description><![CDATA[<p><strong>Сколько вы платите всем банкам и МФО каждый месяц — и уже не справляетесь?</strong> Напишите нам эту сумму. Уменьшим ваш платёж в 5 раз, а долги спишем через банкротство. Через год вы будете жить без долгов.</p>
+<p>Было 25 000 ₽ в месяц банкам → стало 5 000 ₽ нам.<br>Было 50 000 ₽ → стало 10 000 ₽.</p>
+<p>👉 Напишите в чат сумму ваших платежей — посчитаем ваш новый платёж за 5 минут.</p>
+<ul>
+<li>Спишем кредиты, микрозаймы, кредитные карты, налоги и долги ЖКХ — по закону, через суд</li>
+<li>Остановим звонки коллекторов, аресты и удержания с зарплаты</li>
+<li>Сохраним единственное жильё</li>
+<li>Оплата частями от 4 000 ₽ в месяц — без процентов и банков</li>
+<li>Работаем с 2014 года</li>
+<li>Официальный договор, личный юрист, полная конфиденциальность</li>
+</ul>
+<p>Консультация бесплатно — по телефону, в офисе или онлайн.<br>📞 Звоните или напишите в чат «ДОЛГ» — ответим за 5 минут.</p>
+<p><em>Абонентское обслуживание: 4 000 ₽/мес до 36 мес. или 10 000 ₽/мес до 12 мес. Обязательные расходы процедуры оплачиваются отдельно.</em></p>]]></Description>
+    <Address>Санкт-Петербург, Невский пр-т</Address>
+    <Images><Image url="https://raw.githubusercontent.com/mrpakleonid-hue/avito-mcp/main/feed/img/avito-hook.png"/></Images>
+  </Ad>
+  <Ad>
+    <Id>UK-PYA-1</Id>
+    <AvitoId>3958262403</AvitoId>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>Юридические услуги</ServiceSubtype>
+    <ServiceSubspecies>Финансовые обязательства</ServiceSubspecies>
+    <FinanceSpecialization><Option>Банкротство, списание задолженности</Option><Option>Защита по кредитным спорам</Option><Option>Реструктуризация долгов</Option></FinanceSpecialization>
+    <LegalStatus>Юридическая компания</LegalStatus>
+    <WorkExperience>10 лет и больше</WorkExperience>
+    <FormatWork><Option>Сопровождение до результата</Option><Option>Долгосрочное сотрудничество или абонентское сопровождение</Option></FormatWork>
+    <TypesOfCourts><Option>Суды общей юрисдикции</Option><Option>Арбитражные суды</Option></TypesOfCourts>
+    <WorkWith><Option>Физические лица</Option><Option>Самозанятые</Option></WorkWith>
+    <MethodOfBankruptcy><Option>Судебное</Option><Option>Внесудебное</Option></MethodOfBankruptcy>
+    <HelpIsProvided><Option>Заёмщик</Option></HelpIsProvided>
+    <TypesOfLoans><Option>Потребительский кредит</Option><Option>Кредитная карта</Option><Option>Микрозайм</Option><Option>Ипотека</Option><Option>Автокредит</Option></TypesOfLoans>
+    <TypesOfDebt><Option>Кредит</Option><Option>Кредитная карта</Option><Option>Микрозайм</Option><Option>Ипотека</Option><Option>Задолженность по налогам</Option><Option>Задолженность по распискам</Option><Option>Задолженность по штрафам</Option><Option>Задолженность по договорам</Option><Option>Задолженность по ЖКХ</Option></TypesOfDebt>
+    <DifficultSituations><Option>Долг передан коллекторам</Option><Option>Много кредиторов</Option><Option>Есть судебное решение</Option><Option>Идёт исполнительное производство, есть аресты</Option><Option>Есть поручитель или созаёмщик</Option></DifficultSituations>
+    <TakeUrgentOrders>Да</TakeUrgentOrders>
+    <Place><Option>Удалённо</Option><Option>У себя</Option></Place>
+    <Prepayment>Нет</Prepayment>
+    <Consultations>Есть</Consultations>
+    <WorkWithContract>Да</WorkWithContract>
+    <Price>4000</Price>
+    <Title>Банкротство физлиц. Остановим коллекторов</Title>
+    <Description><![CDATA[<p><strong>Долги душат, звонят коллекторы, арестовали карту?</strong> Позвоните — за 10 минут скажем, можно ли списать именно ваши долги.</p>
+<ul>
+<li>Спишем кредиты, микрозаймы, кредитные карты, налоги и долги ЖКХ — по закону, через суд</li>
+<li>Остановим звонки коллекторов, аресты и удержания с зарплаты</li>
+<li>Сохраним единственное жильё</li>
+<li>Оплата частями от 4 000 ₽ в месяц — без процентов и банков</li>
+<li>Работаем с 2014 года</li>
+<li>Официальный договор, личный юрист, полная конфиденциальность</li>
+</ul>
+<p>Консультация бесплатно — по телефону, в офисе или онлайн.<br>📞 Звоните или напишите в чат «ДОЛГ» — ответим за 5 минут.</p>
+<p><em>Абонентское обслуживание: 4 000 ₽/мес до 36 мес. или 10 000 ₽/мес до 12 мес. Обязательные расходы процедуры оплачиваются отдельно.</em></p>]]></Description>
+    <Address>Ставропольский край, Пятигорск, пр-т 40 лет Октября, 51А</Address>
+    <Images><Image url="https://raw.githubusercontent.com/mrpakleonid-hue/avito-mcp/main/feed/img/avito-collectors.png"/></Images>
+  </Ad>
+  <Ad>
+    <Id>UK-MV-1</Id>
+    <AvitoId>3958339389</AvitoId>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>Юридические услуги</ServiceSubtype>
+    <ServiceSubspecies>Финансовые обязательства</ServiceSubspecies>
+    <FinanceSpecialization><Option>Банкротство, списание задолженности</Option><Option>Защита по кредитным спорам</Option><Option>Реструктуризация долгов</Option></FinanceSpecialization>
+    <LegalStatus>Юридическая компания</LegalStatus>
+    <WorkExperience>10 лет и больше</WorkExperience>
+    <FormatWork><Option>Сопровождение до результата</Option><Option>Долгосрочное сотрудничество или абонентское сопровождение</Option></FormatWork>
+    <TypesOfCourts><Option>Суды общей юрисдикции</Option><Option>Арбитражные суды</Option></TypesOfCourts>
+    <WorkWith><Option>Физические лица</Option><Option>Самозанятые</Option></WorkWith>
+    <MethodOfBankruptcy><Option>Судебное</Option><Option>Внесудебное</Option></MethodOfBankruptcy>
+    <HelpIsProvided><Option>Заёмщик</Option></HelpIsProvided>
+    <TypesOfLoans><Option>Потребительский кредит</Option><Option>Кредитная карта</Option><Option>Микрозайм</Option><Option>Ипотека</Option><Option>Автокредит</Option></TypesOfLoans>
+    <TypesOfDebt><Option>Кредит</Option><Option>Кредитная карта</Option><Option>Микрозайм</Option><Option>Ипотека</Option><Option>Задолженность по налогам</Option><Option>Задолженность по распискам</Option><Option>Задолженность по штрафам</Option><Option>Задолженность по договорам</Option><Option>Задолженность по ЖКХ</Option></TypesOfDebt>
+    <DifficultSituations><Option>Долг передан коллекторам</Option><Option>Много кредиторов</Option><Option>Есть судебное решение</Option><Option>Идёт исполнительное производство, есть аресты</Option><Option>Есть поручитель или созаёмщик</Option></DifficultSituations>
+    <TakeUrgentOrders>Да</TakeUrgentOrders>
+    <Place><Option>Удалённо</Option><Option>У себя</Option></Place>
+    <Prepayment>Нет</Prepayment>
+    <Consultations>Есть</Consultations>
+    <WorkWithContract>Да</WorkWithContract>
+    <Price>4000</Price>
+    <Title>Банкротство физлиц. Остановим коллекторов</Title>
+    <Description><![CDATA[<p><strong>Долги душат, звонят коллекторы, арестовали карту?</strong> Позвоните — за 10 минут скажем, можно ли списать именно ваши долги.</p>
+<ul>
+<li>Спишем кредиты, микрозаймы, кредитные карты, налоги и долги ЖКХ — по закону, через суд</li>
+<li>Остановим звонки коллекторов, аресты и удержания с зарплаты</li>
+<li>Сохраним единственное жильё</li>
+<li>Оплата частями от 4 000 ₽ в месяц — без процентов и банков</li>
+<li>Работаем с 2014 года</li>
+<li>Официальный договор, личный юрист, полная конфиденциальность</li>
+</ul>
+<p>Консультация бесплатно — по телефону, в офисе или онлайн.<br>📞 Звоните или напишите в чат «ДОЛГ» — ответим за 5 минут.</p>
+<p><em>Абонентское обслуживание: 4 000 ₽/мес до 36 мес. или 10 000 ₽/мес до 12 мес. Обязательные расходы процедуры оплачиваются отдельно.</em></p>]]></Description>
+    <Address>Ставропольский край, Минераловодский муниципальный округ, Минеральные Воды, пр-т 22-го Партсъезда</Address>
+    <Images><Image url="https://raw.githubusercontent.com/mrpakleonid-hue/avito-mcp/main/feed/img/avito-collectors.png"/></Images>
+  </Ad>
+  <Ad>
+    <Id>UK-GEO-1</Id>
+    <AvitoId>3957773718</AvitoId>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>Юридические услуги</ServiceSubtype>
+    <ServiceSubspecies>Финансовые обязательства</ServiceSubspecies>
+    <FinanceSpecialization><Option>Банкротство, списание задолженности</Option><Option>Защита по кредитным спорам</Option><Option>Реструктуризация долгов</Option></FinanceSpecialization>
+    <LegalStatus>Юридическая компания</LegalStatus>
+    <WorkExperience>10 лет и больше</WorkExperience>
+    <FormatWork><Option>Сопровождение до результата</Option><Option>Долгосрочное сотрудничество или абонентское сопровождение</Option></FormatWork>
+    <TypesOfCourts><Option>Суды общей юрисдикции</Option><Option>Арбитражные суды</Option></TypesOfCourts>
+    <WorkWith><Option>Физические лица</Option><Option>Самозанятые</Option></WorkWith>
+    <MethodOfBankruptcy><Option>Судебное</Option><Option>Внесудебное</Option></MethodOfBankruptcy>
+    <HelpIsProvided><Option>Заёмщик</Option></HelpIsProvided>
+    <TypesOfLoans><Option>Потребительский кредит</Option><Option>Кредитная карта</Option><Option>Микрозайм</Option><Option>Ипотека</Option><Option>Автокредит</Option></TypesOfLoans>
+    <TypesOfDebt><Option>Кредит</Option><Option>Кредитная карта</Option><Option>Микрозайм</Option><Option>Ипотека</Option><Option>Задолженность по налогам</Option><Option>Задолженность по распискам</Option><Option>Задолженность по штрафам</Option><Option>Задолженность по договорам</Option><Option>Задолженность по ЖКХ</Option></TypesOfDebt>
+    <DifficultSituations><Option>Долг передан коллекторам</Option><Option>Много кредиторов</Option><Option>Есть судебное решение</Option><Option>Идёт исполнительное производство, есть аресты</Option><Option>Есть поручитель или созаёмщик</Option></DifficultSituations>
+    <TakeUrgentOrders>Да</TakeUrgentOrders>
+    <Place><Option>Удалённо</Option><Option>У себя</Option></Place>
+    <Prepayment>Нет</Prepayment>
+    <Consultations>Есть</Consultations>
+    <WorkWithContract>Да</WorkWithContract>
+    <Price>4000</Price>
+    <Title>Банкротство физлиц. Остановим коллекторов</Title>
+    <Description><![CDATA[<p><strong>Долги душат, звонят коллекторы, арестовали карту?</strong> Позвоните — за 10 минут скажем, можно ли списать именно ваши долги.</p>
+<ul>
+<li>Спишем кредиты, микрозаймы, кредитные карты, налоги и долги ЖКХ — по закону, через суд</li>
+<li>Остановим звонки коллекторов, аресты и удержания с зарплаты</li>
+<li>Сохраним единственное жильё</li>
+<li>Оплата частями от 4 000 ₽ в месяц — без процентов и банков</li>
+<li>Работаем с 2014 года</li>
+<li>Официальный договор, личный юрист, полная конфиденциальность</li>
+</ul>
+<p>Консультация бесплатно — по телефону, в офисе или онлайн.<br>📞 Звоните или напишите в чат «ДОЛГ» — ответим за 5 минут.</p>
+<p><em>Абонентское обслуживание: 4 000 ₽/мес до 36 мес. или 10 000 ₽/мес до 12 мес. Обязательные расходы процедуры оплачиваются отдельно.</em></p>]]></Description>
+    <Address>Ставропольский край, Георгиевский муниципальный округ, Георгиевск, ул. Калинина, 95</Address>
+    <Images><Image url="https://raw.githubusercontent.com/mrpakleonid-hue/avito-mcp/main/feed/img/avito-collectors.png"/></Images>
+  </Ad>
+  <Ad>
+    <Id>UK-ROS-1</Id>
+    <AvitoId>7285902094</AvitoId>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>Юридические услуги</ServiceSubtype>
+    <ServiceSubspecies>Финансовые обязательства</ServiceSubspecies>
+    <FinanceSpecialization><Option>Банкротство, списание задолженности</Option><Option>Защита по кредитным спорам</Option><Option>Реструктуризация долгов</Option></FinanceSpecialization>
+    <LegalStatus>Юридическая компания</LegalStatus>
+    <WorkExperience>10 лет и больше</WorkExperience>
+    <FormatWork><Option>Сопровождение до результата</Option><Option>Долгосрочное сотрудничество или абонентское сопровождение</Option></FormatWork>
+    <TypesOfCourts><Option>Суды общей юрисдикции</Option><Option>Арбитражные суды</Option></TypesOfCourts>
+    <WorkWith><Option>Физические лица</Option><Option>Самозанятые</Option></WorkWith>
+    <MethodOfBankruptcy><Option>Судебное</Option><Option>Внесудебное</Option></MethodOfBankruptcy>
+    <HelpIsProvided><Option>Заёмщик</Option></HelpIsProvided>
+    <TypesOfLoans><Option>Потребительский кредит</Option><Option>Кредитная карта</Option><Option>Микрозайм</Option><Option>Ипотека</Option><Option>Автокредит</Option></TypesOfLoans>
+    <TypesOfDebt><Option>Кредит</Option><Option>Кредитная карта</Option><Option>Микрозайм</Option><Option>Ипотека</Option><Option>Задолженность по налогам</Option><Option>Задолженность по распискам</Option><Option>Задолженность по штрафам</Option><Option>Задолженность по договорам</Option><Option>Задолженность по ЖКХ</Option></TypesOfDebt>
+    <DifficultSituations><Option>Долг передан коллекторам</Option><Option>Много кредиторов</Option><Option>Есть судебное решение</Option><Option>Идёт исполнительное производство, есть аресты</Option><Option>Есть поручитель или созаёмщик</Option></DifficultSituations>
+    <TakeUrgentOrders>Да</TakeUrgentOrders>
+    <Place><Option>Удалённо</Option><Option>У себя</Option></Place>
+    <Prepayment>Нет</Prepayment>
+    <Consultations>Есть</Consultations>
+    <WorkWithContract>Да</WorkWithContract>
+    <Price>4000</Price>
+    <Title>Банкротство физлиц. Остановим коллекторов</Title>
+    <Description><![CDATA[<p><strong>Долги душат, звонят коллекторы, арестовали карту?</strong> Позвоните — за 10 минут скажем, можно ли списать именно ваши долги.</p>
+<ul>
+<li>Спишем кредиты, микрозаймы, кредитные карты, налоги и долги ЖКХ — по закону, через суд</li>
+<li>Остановим звонки коллекторов, аресты и удержания с зарплаты</li>
+<li>Сохраним единственное жильё</li>
+<li>Оплата частями от 4 000 ₽ в месяц — без процентов и банков</li>
+<li>Работаем с 2014 года</li>
+<li>Официальный договор, личный юрист, полная конфиденциальность</li>
+</ul>
+<p>Консультация бесплатно — по телефону, в офисе или онлайн.<br>📞 Звоните или напишите в чат «ДОЛГ» — ответим за 5 минут.</p>
+<p><em>Абонентское обслуживание: 4 000 ₽/мес до 36 мес. или 10 000 ₽/мес до 12 мес. Обязательные расходы процедуры оплачиваются отдельно.</em></p>]]></Description>
+    <Address>Ростовская обл., Ростов-на-Дону, Ворошиловский пр-т</Address>
+    <Images><Image url="https://raw.githubusercontent.com/mrpakleonid-hue/avito-mcp/main/feed/img/avito-collectors.png"/></Images>
+  </Ad>
 </Ads>
